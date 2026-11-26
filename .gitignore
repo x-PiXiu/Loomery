@@ -2,6 +2,7 @@ node_modules/
 dist/
 out/
 *.log
+*.jsonl
 coverage/
 .DS_Store
 .turbo/
